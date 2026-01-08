@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Mariya S Akkara! 👋
+Welcome to my GitHub! I’m a Data Analyst and Storyteller with hands-on experience in data scraping , predictive modeling , and building interactive Power BI and Tableau dashboards to drive business intelligence.
 
-<!--
-**mariyaakkara/mariyaakkara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
+### 🌟 About Me
+* 📊 Technically skilled Data Analyst with expertise in organizing, extracting, and manipulating complex data.
+* 🛠️ Experienced in building end-to-end machine learning workflows and automated data scraping.
+* 💡 Passionate about connecting technical solutions to organizational goals through evidence-based insights.
+* 🎓 MBA in IT with a focus on improving data workflows and scalable business growth.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💼 Technical Skills
+* **Languages:** Python (Pandas, NumPy), SQL (MySQL), HTML, CSS, Javascript.
+* **Visualization Tools:** MS Power BI (DAX), Tableau, Matplotlib, Seaborn.
+* **Data Science:** Predictive Modeling, Machine Learning (Scikit-learn), Hypothesis Testing, Data Scraping[.
+* **Concepts:** Data Preprocessing, Statistical Analysis, ETL Processes, Database Management.
+
+---
+
+### 🌐 Connect with Me
+* 📬 **Email:** akkaramariya@gmail.com 
+* 💼 **LinkedIn:** [https://www.linkedin.com/in/mariya-s-akkara-668bbb18a/] 
+
+---
+
+### 🏆 Achievements & Certifications
+* 🎓 **Data Analytics Advanced Course** | AIT 
+* 💻 **Full Stack Web Development** | Ping Foundation 
+* 🤖 **Embedded Systems & IoT Internship** | Spatez Technology 
+
+---
+
+Thanks for stopping by! Let’s connect and collaborate on building data-driven solutions.
+
