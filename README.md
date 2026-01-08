@@ -13,7 +13,7 @@ Welcome to my GitHub! I’m a Data Analyst and Storyteller with hands-on experie
 ### 💼 Technical Skills
 * **Languages:** Python (Pandas, NumPy), SQL (MySQL), HTML, CSS, Javascript.
 * **Visualization Tools:** MS Power BI (DAX), Tableau, Matplotlib, Seaborn.
-* **Data Science:** Predictive Modeling, Machine Learning (Scikit-learn), Hypothesis Testing, Data Scraping[.
+* **Data Science:** Predictive Modeling, Machine Learning (Scikit-learn), Hypothesis Testing, Data Scraping.
 * **Concepts:** Data Preprocessing, Statistical Analysis, ETL Processes, Database Management.
 
 ---
