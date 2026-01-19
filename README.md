@@ -20,7 +20,7 @@ Welcome to my GitHub! I’m a Data Analyst and Storyteller with hands-on experie
 
 ### 🌐 Connect with Me
 * 📬 **Email:** akkaramariya@gmail.com 
-* 💼 **LinkedIn:** [https://www.linkedin.com/in/mariya-s-akkara-668bbb18a/] 
+* 💼 **LinkedIn:** https://www.linkedin.com/in/mariya-s-akkara-668bbb18a/ 
 
 ---
 
