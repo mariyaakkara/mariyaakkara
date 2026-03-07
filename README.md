@@ -25,6 +25,7 @@ Welcome to my GitHub! I’m a Data Analyst and Storyteller with hands-on experie
 ---
 
 ### 🏆 Achievements & Certifications
+* 🎓 **TATA - GenAI	Powered	Data	Analytics	Job	Simulation** | Forage
 * 🎓 **Data Analytics Advanced Course** | AIT 
 * 💻 **Full Stack Web Development** | Ping Foundation 
 * 🤖 **Embedded Systems & IoT Internship** | Spatez Technology 
